@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Quản lý Đoàn viên",
+  "description": "Hệ thống quản lý đoàn viên, điểm danh hàng ngày, thống kê số liệu, xuất báo cáo và gửi thông báo nhắc nhở tự động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
